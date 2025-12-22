@@ -1,1 +1,1 @@
-# Capstone-motivational-meme
+# motivational-meme
